@@ -11,7 +11,7 @@ smartGLView.getSmartGLRenderer().setClearColor(0,0,0,0);
 
 
 TODO:
-* document sources with javadoc
+* document sources with javadoc (start with touch events)
 * document wiki with advanced usage
 * add VBO
 * add lightning
