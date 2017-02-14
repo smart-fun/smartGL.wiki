@@ -14,7 +14,8 @@ Let's animate a medusa! We will create a png with 3 images, and create 4 frames 
 - frame 4: middle picture for 0.10 seconds
 (then it will cycle).
 
-![](extras/medusa_ani.png)
+![](https://github.com/smart-fun/smartGL/raw/master/extras/medusa_ani.png?raw=true)
+
 
 Your sprite must inherit from AnimatedSprite. You will be then able to call addFrame on it.
 
