@@ -3,6 +3,7 @@
 Here are some advanced uses of smartGL library.
 
 * [Animated Sprite Textures](https://github.com/smart-fun/smartGL/wiki/Animated-Sprite-Textures)
+* [Collisions with Sprites](https://github.com/smart-fun/smartGL/wiki/Collisions-with-Sprites)
 * [Texts as Textures](https://github.com/smart-fun/smartGL/wiki/Texts-as-Textures)
 
 ## Collisions with Sprites ##
