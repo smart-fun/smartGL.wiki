@@ -4,23 +4,8 @@ Here are some advanced uses of smartGL library.
 
 * [Animated Sprite Textures](https://github.com/smart-fun/smartGL/wiki/Animated-Sprite-Textures)
 * [Collisions with Sprites](https://github.com/smart-fun/smartGL/wiki/Collisions-with-Sprites)
+* [Take a Screenshot](https://github.com/smart-fun/smartGL/wiki/Take-a-Screenshot)
 * [Texts as Textures](https://github.com/smart-fun/smartGL/wiki/Texts-as-Textures)
-
-## Take a Screenshot ##
-
-It is possible to take a "screenshot" (Bitmap) of the smartGLView. Just call takeScreenshot on the smartGLRenderer and get the result in a callback.
-
-```java
-SmartGLRenderer renderer = smartGLView.getSmartGLRenderer();
-renderer.takeScreenshot(new OpenGLRenderer.OnTakeScreenshot() {
-    @Override
-    public void screenshotTaken(Bitmap bitmap) {
-        // use the bitmap here, for example to put it in a ImageView
-        ImageView screenshotView = (ImageView) findViewById(R.id.screenshotView);
-        screenshotView.setImageBitmap(bitmap);
-    }
-});
-```
 
 ## Transparent Background ##
 
