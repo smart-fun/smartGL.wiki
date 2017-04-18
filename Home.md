@@ -2,6 +2,8 @@
 
 Here are some advanced uses of smartGL library.
 
+* [Texts as Textures](https://github.com/smart-fun/smartGL/wiki/Texts-as-Textures)
+
 ## Animated Sprite Textures ##
 
 It is possible to create animated textures for sprites, like gif. The idea is to create a big texture including all images of the animation, and then create frames with some parts of that texture.
