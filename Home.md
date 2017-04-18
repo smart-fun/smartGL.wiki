@@ -2,6 +2,7 @@
 
 Here are some advanced uses of smartGL library.
 
+* [Animated Sprite Textures](https://github.com/smart-fun/smartGL/wiki/Animated-Sprite-Textures)
 * [Texts as Textures](https://github.com/smart-fun/smartGL/wiki/Texts-as-Textures)
 
 ## Animated Sprite Textures ##
