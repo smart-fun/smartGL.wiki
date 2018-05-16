@@ -29,7 +29,7 @@ public class Medusa extends AnimatedSprite {
     }
 ```
 
-Note: if you don't want to set a duration for a frame, just put 0 for durartion, and manually call setFrame(int frameNumber) when you want to display a given frame.
+Note: if you don't want to set a duration for a frame, just put 0 for duration, and manually call setFrame(int frameNumber) when you want to display a given frame.
 
 ![](https://github.com/smart-fun/smartGL/raw/master/extras/medusa.gif?raw=true)
 
